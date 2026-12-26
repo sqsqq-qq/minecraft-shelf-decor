@@ -1,0 +1,20 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+[[mods]]
+modId="shelfdecor"
+version="1.3.3"
+displayName="Shelf Decor"
+description="Decorative tabletop objects."
+[[dependencies.shelfdecor]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.shelfdecor]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.268,)"
+ordering="NONE"
+side="BOTH"

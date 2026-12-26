@@ -1,0 +1,21 @@
+newmtl dark
+Kd 1 1 1
+map_Kd shelfdecor:block/dark
+newmtl full
+Kd 1 1 1
+map_Kd shelfdecor:block/full
+newmtl empty
+Kd 1 1 1
+map_Kd shelfdecor:block/empty
+newmtl cap
+Kd 1 1 1
+map_Kd shelfdecor:block/cap
+newmtl gold
+Kd 1 1 1
+map_Kd shelfdecor:block/gold
+newmtl paper
+Kd 1 1 1
+map_Kd shelfdecor:block/paper
+newmtl label
+Kd 1 1 1
+map_Kd shelfdecor:block/label

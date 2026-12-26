@@ -1,0 +1,9 @@
+newmtl label
+Kd 1 1 1
+map_Kd shelfdecor:item/pulseup
+newmtl blue
+Kd 1 1 1
+map_Kd shelfdecor:item/pulseup_blue
+newmtl metal
+Kd 1 1 1
+map_Kd shelfdecor:item/pulseup_lid

@@ -1,0 +1,8 @@
+{
+  "type":"minecraft:crafting_shapeless",
+  "ingredients":[
+    {"type":"neoforge:components","items":["minecraft:potion"],"components":{"minecraft:potion_contents":{"potion":"minecraft:water"}}},
+    {"item":"minecraft:glowstone_dust"}
+  ],
+  "result":{"id":"shelfdecor:pulseup","count":1}
+}

@@ -1,0 +1,13 @@
+{
+  "block.shelfdecor.jagermeister": "Бутылка Jägermeister",
+  "block.shelfdecor.orb": "Верити",
+  "effect.shelfdecor.stag": "Дух оленя",
+  "effect.shelfdecor.tipsy": "Опьянение",
+  "shelfdecor.sips": "Порций осталось: %s/5",
+  "shelfdecor.controls": "Зажать ПКМ — пить · Shift + ПКМ — поставить",
+  "item.shelfdecor.pulseup": "Энергетик PulseUp",
+  "item.shelfdecor.disposable": "Одноразка",
+  "item.shelfdecor.pulseup.hint": "Скорость I и Прыгучесть I · 0:30",
+  "item.shelfdecor.disposable.hint": "Сопротивление I · 0:20",
+  "shelfdecor.puffs": "Осталось затяжек: %s/%s"
+}

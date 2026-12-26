@@ -1,0 +1,35 @@
+{
+  "parent": "shelfdecor:block/jagermeister",
+  "overrides": [
+    {
+      "predicate": {
+        "shelfdecor:fill": 0.2
+      },
+      "model": "shelfdecor:block/bottle_1"
+    },
+    {
+      "predicate": {
+        "shelfdecor:fill": 0.4
+      },
+      "model": "shelfdecor:block/bottle_2"
+    },
+    {
+      "predicate": {
+        "shelfdecor:fill": 0.6
+      },
+      "model": "shelfdecor:block/bottle_3"
+    },
+    {
+      "predicate": {
+        "shelfdecor:fill": 0.8
+      },
+      "model": "shelfdecor:block/bottle_4"
+    },
+    {
+      "predicate": {
+        "shelfdecor:fill": 1
+      },
+      "model": "shelfdecor:block/bottle_5"
+    }
+  ]
+}

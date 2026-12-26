@@ -1,0 +1,84 @@
+{
+  "variants": {
+    "facing=north,sips=1": {
+      "model": "shelfdecor:block/bottle_1",
+      "y": 0
+    },
+    "facing=east,sips=1": {
+      "model": "shelfdecor:block/bottle_1",
+      "y": 90
+    },
+    "facing=south,sips=1": {
+      "model": "shelfdecor:block/bottle_1",
+      "y": 180
+    },
+    "facing=west,sips=1": {
+      "model": "shelfdecor:block/bottle_1",
+      "y": 270
+    },
+    "facing=north,sips=2": {
+      "model": "shelfdecor:block/bottle_2",
+      "y": 0
+    },
+    "facing=east,sips=2": {
+      "model": "shelfdecor:block/bottle_2",
+      "y": 90
+    },
+    "facing=south,sips=2": {
+      "model": "shelfdecor:block/bottle_2",
+      "y": 180
+    },
+    "facing=west,sips=2": {
+      "model": "shelfdecor:block/bottle_2",
+      "y": 270
+    },
+    "facing=north,sips=3": {
+      "model": "shelfdecor:block/bottle_3",
+      "y": 0
+    },
+    "facing=east,sips=3": {
+      "model": "shelfdecor:block/bottle_3",
+      "y": 90
+    },
+    "facing=south,sips=3": {
+      "model": "shelfdecor:block/bottle_3",
+      "y": 180
+    },
+    "facing=west,sips=3": {
+      "model": "shelfdecor:block/bottle_3",
+      "y": 270
+    },
+    "facing=north,sips=4": {
+      "model": "shelfdecor:block/bottle_4",
+      "y": 0
+    },
+    "facing=east,sips=4": {
+      "model": "shelfdecor:block/bottle_4",
+      "y": 90
+    },
+    "facing=south,sips=4": {
+      "model": "shelfdecor:block/bottle_4",
+      "y": 180
+    },
+    "facing=west,sips=4": {
+      "model": "shelfdecor:block/bottle_4",
+      "y": 270
+    },
+    "facing=north,sips=5": {
+      "model": "shelfdecor:block/bottle_5",
+      "y": 0
+    },
+    "facing=east,sips=5": {
+      "model": "shelfdecor:block/bottle_5",
+      "y": 90
+    },
+    "facing=south,sips=5": {
+      "model": "shelfdecor:block/bottle_5",
+      "y": 180
+    },
+    "facing=west,sips=5": {
+      "model": "shelfdecor:block/bottle_5",
+      "y": 270
+    }
+  }
+}
